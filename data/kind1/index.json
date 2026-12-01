@@ -17,9 +17,10 @@
     "2026-W49-lesen-fc-bayern-muenchen.json",
     "2026-W49-lesen-drachen.json"
   ],
-  "aktuellesBild": "2026-W46-bild.json",
+  "aktuellesBild": "2026-W49-bild.json",
   "bilder": [
     "2026-W44-bild.json",
-    "2026-W46-bild.json"
+    "2026-W46-bild.json",
+    "2026-W49-bild.json"
   ]
 }
