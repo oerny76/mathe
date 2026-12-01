@@ -1,0 +1,46 @@
+{
+  "kind": "Marlene",
+  "alter": 12,
+  "erstellt": "2026-12-01",
+  "woche": "2026-W49",
+  "bereich": "kopfrechnen",
+  "titel": "Kopfrechnen: Terme, Prozente und Gleichungen 🧠",
+  "aufgaben": [
+    {
+      "id": 1,
+      "typ": "rechnen",
+      "frage": "(−6) × 14 = ?",
+      "loesung": "-84"
+    },
+    {
+      "id": 2,
+      "typ": "rechnen",
+      "frage": "45 % von 280 = ?",
+      "loesung": "126"
+    },
+    {
+      "id": 3,
+      "typ": "rechnen",
+      "frage": "Wie viel ist 5/12 von 96?",
+      "loesung": "40"
+    },
+    {
+      "id": 4,
+      "typ": "rechnen",
+      "frage": "−47 + 29 = ?",
+      "loesung": "-18"
+    },
+    {
+      "id": 5,
+      "typ": "rechnen",
+      "frage": "Berechne 7a − 3b für a = 6 und b = −2.",
+      "loesung": "48"
+    },
+    {
+      "id": 6,
+      "typ": "rechnen",
+      "frage": "Löse: 2 × (x + 5) = 38. Wie groß ist x?",
+      "loesung": "14"
+    }
+  ]
+}

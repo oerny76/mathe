@@ -1,0 +1,46 @@
+{
+  "kind": "Tim",
+  "alter": 9,
+  "erstellt": "2026-12-01",
+  "woche": "2026-W49",
+  "bereich": "grundrechenarten",
+  "titel": "Grundrechenarten: Weihnachtsmarkt-Rechnen 🎄",
+  "aufgaben": [
+    {
+      "id": 1,
+      "typ": "rechnen",
+      "frage": "3476 + 2859 = ?",
+      "loesung": "6335"
+    },
+    {
+      "id": 2,
+      "typ": "rechnen",
+      "frage": "7000 − 3418 = ?",
+      "loesung": "3582"
+    },
+    {
+      "id": 3,
+      "typ": "rechnen",
+      "frage": "56 × 8 = ?",
+      "loesung": "448"
+    },
+    {
+      "id": 4,
+      "typ": "rechnen",
+      "frage": "432 : 8 = ?",
+      "loesung": "54"
+    },
+    {
+      "id": 5,
+      "typ": "sachaufgabe",
+      "frage": "Die Klasse kauft auf dem Weihnachtsmarkt 18 Tüten gebrannte Mandeln für je 4 Euro. Sie bezahlt mit einem 100-Euro-Schein. Wie viel Euro bekommt sie zurück?",
+      "loesung": "28"
+    },
+    {
+      "id": 6,
+      "typ": "knobelaufgabe",
+      "frage": "Ich denke mir eine Zahl. Verdopple ich sie und addiere dann 15, erhalte ich 49. Welche Zahl habe ich mir gedacht?",
+      "loesung": "17"
+    }
+  ]
+}
