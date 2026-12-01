@@ -1,0 +1,77 @@
+{
+  "kind": "Tim",
+  "alter": 9,
+  "erstellt": "2026-12-01",
+  "woche": "2026-W49",
+  "bereich": "lesen",
+  "titel": "Lesetext: Das Hallenturnier",
+  "text": "Im Dezember liegt draußen Schnee. Der Fußballplatz ist hart gefroren, deshalb trainieren die Kinder vom SV Rotbach in der Turnhalle. Am Samstag findet dort ein Hallenturnier statt. Sechs Mannschaften machen mit.\n\nFelix ist aufgeregt. Er spielt im Mittelfeld und trägt die Nummer 8. Um seinen Hals hängt ein Schal mit der Aufschrift „FC Bayern München“. Den hat seine Oma gestrickt. Felix weiß schon lange, dass dieser Verein im Jahr 1900 gegründet wurde. Er hat sogar ein Poster davon an der Wand hängen.\n\nTrainerin Kaya zählt noch einmal durch. „Wir sind zwölf Kinder“, sagt sie. „Immer fünf spielen gleichzeitig, die anderen wechseln ein.“ Das erste Spiel gewinnt der SV Rotbach mit 4 zu 2. Felix schießt zwei Tore. Im zweiten Spiel steht es lange 0 zu 0. Dann passt Nora den Ball quer durch die Halle. Felix läuft los und trifft ins lange Eck. Die ganze Halle jubelt.\n\nIm Finale verlieren die Kinder knapp mit 2 zu 3. Felix ist traurig. Doch Trainerin Kaya lächelt: „Ihr habt als Team gespielt. Das ist wichtiger als jeder Pokal.“ Zum Trost gibt es heißen Kinderpunsch und für jeden eine Medaille. Auf dem Heimweg sagt Felix: „Nächstes Jahr holen wir den Pokal!“",
+  "aufgaben": [
+    {
+      "id": 1,
+      "typ": "leseverstehen",
+      "frage": "Wo findet das Hallenturnier statt?",
+      "optionen": [
+        "auf dem Fußballplatz",
+        "in der Turnhalle",
+        "im Stadion"
+      ],
+      "loesung": "in der Turnhalle"
+    },
+    {
+      "id": 2,
+      "typ": "leseverstehen",
+      "frage": "Wie viele Mannschaften machen beim Turnier mit?",
+      "optionen": [
+        "sechs",
+        "vier",
+        "zwölf"
+      ],
+      "loesung": "sechs"
+    },
+    {
+      "id": 3,
+      "typ": "leseverstehen",
+      "frage": "Welche Nummer trägt Felix?",
+      "optionen": [
+        "6",
+        "10",
+        "8"
+      ],
+      "loesung": "8"
+    },
+    {
+      "id": 4,
+      "typ": "leseverstehen",
+      "frage": "In welchem Jahr wurde der FC Bayern München gegründet?",
+      "optionen": [
+        "1900",
+        "1950",
+        "2000"
+      ],
+      "loesung": "1900"
+    },
+    {
+      "id": 5,
+      "typ": "leseverstehen",
+      "frage": "Wie endet das Finale?",
+      "optionen": [
+        "3 zu 2",
+        "2 zu 3",
+        "1 zu 3"
+      ],
+      "loesung": "2 zu 3"
+    },
+    {
+      "id": 6,
+      "typ": "leseverstehen",
+      "frage": "Was ist laut Trainerin Kaya wichtiger als jeder Pokal?",
+      "optionen": [
+        "möglichst viele Tore zu schießen",
+        "besonders schnell zu laufen",
+        "als Team zu spielen"
+      ],
+      "loesung": "als Team zu spielen"
+    }
+  ]
+}

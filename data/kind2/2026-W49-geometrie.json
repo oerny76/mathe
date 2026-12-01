@@ -1,0 +1,51 @@
+{
+  "kind": "Marlene",
+  "alter": 12,
+  "erstellt": "2026-12-01",
+  "woche": "2026-W49",
+  "bereich": "geometrie",
+  "titel": "Geometrie: Winkel, Trapez und Prismen 📐",
+  "aufgaben": [
+    {
+      "id": 1,
+      "typ": "rechnen",
+      "frage": "Zwei Geraden schneiden sich. Ein Winkel ist 65° groß. Wie groß ist sein Nebenwinkel in Grad?",
+      "loesung": "115"
+    },
+    {
+      "id": 2,
+      "typ": "rechnen",
+      "frage": "Ein Trapez hat die parallelen Seiten a = 9 cm und c = 5 cm und die Höhe h = 6 cm. Wie groß ist sein Flächeninhalt in cm²?",
+      "loesung": "42"
+    },
+    {
+      "id": 3,
+      "typ": "rechnen",
+      "frage": "Ein gleichschenkliges Dreieck hat an der Spitze einen Winkel von 40°. Wie groß ist jeder Basiswinkel in Grad?",
+      "loesung": "70"
+    },
+    {
+      "id": 4,
+      "typ": "rechnen",
+      "frage": "Ein Prisma hat als Grundfläche ein Dreieck mit 14 cm² Flächeninhalt und ist 9 cm hoch. Wie groß ist sein Volumen in cm³?",
+      "loesung": "126"
+    },
+    {
+      "id": 5,
+      "typ": "rechnen",
+      "frage": "Zwei Winkel eines Dreiecks sind 58° und 74° groß. Wie groß ist der Außenwinkel am dritten Winkel in Grad?",
+      "loesung": "132"
+    },
+    {
+      "id": 6,
+      "typ": "knobelaufgabe",
+      "frage": "Wie viele Kanten hat ein dreiseitiges Prisma?",
+      "optionen": [
+        "6",
+        "9",
+        "12"
+      ],
+      "loesung": "9"
+    }
+  ]
+}

@@ -11,11 +11,16 @@
     "2026-W46-kopfrechnen.json",
     "2026-W46-einmaleins.json",
     "2026-W46-geometrie.json",
-    "2026-W46-englisch.json"
+    "2026-W46-englisch.json",
+    "2026-W49-kopfrechnen.json",
+    "2026-W49-einmaleins.json",
+    "2026-W49-geometrie.json",
+    "2026-W49-englisch.json"
   ],
-  "aktuellesBild": "2026-W46-bild.json",
+  "aktuellesBild": "2026-W49-bild.json",
   "bilder": [
     "2026-W44-bild.json",
-    "2026-W46-bild.json"
+    "2026-W46-bild.json",
+    "2026-W49-bild.json"
   ]
 }

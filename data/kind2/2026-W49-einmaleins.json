@@ -1,0 +1,46 @@
+{
+  "kind": "Marlene",
+  "alter": 12,
+  "erstellt": "2026-12-01",
+  "woche": "2026-W49",
+  "bereich": "einmaleins",
+  "titel": "Einmaleins für Profis: Runde 7 ✖️",
+  "aufgaben": [
+    {
+      "id": 1,
+      "typ": "rechnen",
+      "frage": "24 × 13 = ?",
+      "loesung": "312"
+    },
+    {
+      "id": 2,
+      "typ": "rechnen",
+      "frage": "17 × 16 = ?",
+      "loesung": "272"
+    },
+    {
+      "id": 3,
+      "typ": "rechnen",
+      "frage": "667 : 29 = ?",
+      "loesung": "23"
+    },
+    {
+      "id": 4,
+      "typ": "rechnen",
+      "frage": "3 hoch 5 = ?",
+      "loesung": "243"
+    },
+    {
+      "id": 5,
+      "typ": "rechnen",
+      "frage": "38 × 15 = ?",
+      "loesung": "570"
+    },
+    {
+      "id": 6,
+      "typ": "rechnen",
+      "frage": "884 : 26 = ?",
+      "loesung": "34"
+    }
+  ]
+}

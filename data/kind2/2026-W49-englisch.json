@@ -1,0 +1,78 @@
+{
+  "kind": "Marlene",
+  "alter": 12,
+  "erstellt": "2026-12-01",
+  "woche": "2026-W49",
+  "bereich": "lesen",
+  "sprache": "englisch",
+  "titel": "The Footprints in the Snow",
+  "text": "Ella and Ben are in the school detective club. It is a cold Monday morning in December. There is snow in the school yard. At the front door, Mrs Lane, the cook, is very sad. “My Christmas cookies are gone!” she says. “I baked forty cookies for the school party.”\n\nElla looks at the ground. She sees small footprints in the snow. They are not from shoes. They have four toes, and they go around the building. Ben takes a photo of the footprints. Then the two friends follow them to the old garden shed.\n\nThe door is open. Behind some boxes, they see a small brown dog. It has cookie crumbs on its nose! Next to the dog sits Mr Hill, the caretaker. “This is Biscuit,” he says. “He came to the school yesterday. He was very hungry.” Everybody laughs. Mrs Lane smiles and bakes new cookies. This time, Biscuit gets one too.",
+  "aufgaben": [
+    {
+      "id": 1,
+      "typ": "leseverstehen",
+      "frage": "What is missing?",
+      "optionen": [
+        "Christmas cookies",
+        "Christmas cards",
+        "Christmas candles"
+      ],
+      "loesung": "Christmas cookies"
+    },
+    {
+      "id": 2,
+      "typ": "leseverstehen",
+      "frage": "How many cookies did Mrs Lane bake?",
+      "optionen": [
+        "fourteen",
+        "forty",
+        "fifty"
+      ],
+      "loesung": "forty"
+    },
+    {
+      "id": 3,
+      "typ": "leseverstehen",
+      "frage": "What do Ella and Ben see in the snow?",
+      "optionen": [
+        "a red scarf",
+        "a long rope",
+        "small footprints"
+      ],
+      "loesung": "small footprints"
+    },
+    {
+      "id": 4,
+      "typ": "leseverstehen",
+      "frage": "Where do the footprints lead?",
+      "optionen": [
+        "to the gym",
+        "to the garden shed",
+        "to the kitchen"
+      ],
+      "loesung": "to the garden shed"
+    },
+    {
+      "id": 5,
+      "typ": "leseverstehen",
+      "frage": "Who is Biscuit?",
+      "optionen": [
+        "a dog",
+        "a cat",
+        "a boy"
+      ],
+      "loesung": "a dog"
+    },
+    {
+      "id": 6,
+      "typ": "leseverstehen",
+      "frage": "What does Mrs Lane do at the end?",
+      "optionen": [
+        "She calls the police.",
+        "She buys a dog.",
+        "She bakes new cookies."
+      ],
+      "loesung": "She bakes new cookies."
+    }
+  ]
+}

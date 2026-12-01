@@ -1,0 +1,46 @@
+{
+  "kind": "Tim",
+  "alter": 9,
+  "erstellt": "2026-12-01",
+  "woche": "2026-W49",
+  "bereich": "einmaleins",
+  "titel": "Einmaleins: Große Päckchen, Runde 3 📦",
+  "aufgaben": [
+    {
+      "id": 1,
+      "typ": "rechnen",
+      "frage": "9 × 18 = ?",
+      "loesung": "162"
+    },
+    {
+      "id": 2,
+      "typ": "rechnen",
+      "frage": "12 × 14 = ?",
+      "loesung": "168"
+    },
+    {
+      "id": 3,
+      "typ": "rechnen",
+      "frage": "252 : 18 = ?",
+      "loesung": "14"
+    },
+    {
+      "id": 4,
+      "typ": "rechnen",
+      "frage": "15 × 16 = ?",
+      "loesung": "240"
+    },
+    {
+      "id": 5,
+      "typ": "rechnen",
+      "frage": "221 : 13 = ?",
+      "loesung": "17"
+    },
+    {
+      "id": 6,
+      "typ": "rechnen",
+      "frage": "13 × 15 = ?",
+      "loesung": "195"
+    }
+  ]
+}

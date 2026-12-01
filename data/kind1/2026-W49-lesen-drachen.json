@@ -1,0 +1,77 @@
+{
+  "kind": "Tim",
+  "alter": 9,
+  "erstellt": "2026-12-01",
+  "woche": "2026-W49",
+  "bereich": "lesen",
+  "titel": "Lesetext: Funke und der Weihnachtsmarkt",
+  "text": "Im Dorf Silberbach lag Anfang Dezember hoher Schnee. Am Samstag sollte der Weihnachtsmarkt beginnen. Doch am Morgen fiel der Strom aus, und die vielen Lichterketten blieben dunkel. Bürgermeister Anker seufzte: „Ohne Licht wird es kein schöner Markt.“\n\nDie neunjährige Lea hörte das. Sie dachte an die Höhle im Wald, die sie vor einer Woche entdeckt hatte. Darin wohnte der kleine Drache Funke. Er hatte einen dicken Schnupfen und hustete statt Feuer nur Schneeflocken.\n\nLea packte eine Thermoskanne mit Honigtee ein und lief zum Wald. „Trink das, dann wird dir warm“, sagte sie. Funke trank drei Tassen und schnaufte tief durch. Plötzlich stieg eine kleine Flamme aus seiner Nase. „Es klappt wieder!“, rief er.\n\nGemeinsam gingen sie zum Dorfplatz. Alle Leute staunten, als der Drache kam. Lea erklärte, wie er helfen konnte. Funke zündete vorsichtig die sechs großen Feuerschalen an. Warmes Licht legte sich über die Buden. Die Kinder sangen, und es duftete nach Zimt und Punsch.\n\nDer Bürgermeister bedankte sich bei Funke mit einer Tüte gebrannter Mandeln. „Du bist unser Lichtbringer“, sagte er. Von diesem Tag an half der kleine Drache jedes Jahr beim Weihnachtsmarkt. Und Lea brachte ihm immer eine Thermoskanne Tee mit.",
+  "aufgaben": [
+    {
+      "id": 1,
+      "typ": "leseverstehen",
+      "frage": "Wie heißt das Dorf?",
+      "optionen": [
+        "Silbertal",
+        "Winterbach",
+        "Silberbach"
+      ],
+      "loesung": "Silberbach"
+    },
+    {
+      "id": 2,
+      "typ": "leseverstehen",
+      "frage": "Was fällt am Samstagmorgen aus?",
+      "optionen": [
+        "der Strom",
+        "das Wasser",
+        "die Heizung"
+      ],
+      "loesung": "der Strom"
+    },
+    {
+      "id": 3,
+      "typ": "leseverstehen",
+      "frage": "Wie alt ist Lea?",
+      "optionen": [
+        "8",
+        "9",
+        "10"
+      ],
+      "loesung": "9"
+    },
+    {
+      "id": 4,
+      "typ": "leseverstehen",
+      "frage": "Was hustet der Drache statt Feuer?",
+      "optionen": [
+        "Schneeflocken",
+        "Rauch",
+        "Wasser"
+      ],
+      "loesung": "Schneeflocken"
+    },
+    {
+      "id": 5,
+      "typ": "leseverstehen",
+      "frage": "Wie viele Feuerschalen zündet Funke an?",
+      "optionen": [
+        "vier",
+        "sechs",
+        "zehn"
+      ],
+      "loesung": "sechs"
+    },
+    {
+      "id": 6,
+      "typ": "leseverstehen",
+      "frage": "Was packt Lea in die Thermoskanne?",
+      "optionen": [
+        "Kakao",
+        "Suppe",
+        "Honigtee"
+      ],
+      "loesung": "Honigtee"
+    }
+  ]
+}
